@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(14, 13, 13);
+    color: whitesmoke;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.greenfont{
+    color: rgb(57, 167, 57);
+}
+
+.box{
+    width: 500px;
+    margin: auto;
+}
+
+button{
+    height: 30px;
+    padding: 5px 16px;
+    margin: 5px;
+    border-radius: 50px;
+}
+
+#space{
+    margin-left:  15px;
+    color: rgb(57, 228, 57);
+}
