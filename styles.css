@@ -24,3 +24,7 @@ button{
     margin-left:  15px;
     color: rgb(57, 228, 57);
 }
+
+img{
+    max-width: 360px;
+}
